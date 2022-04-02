@@ -15,4 +15,4 @@ Logger logger = new Logger(null, true);
 logger.Info("Hello, world!");
 ```
 
-It's literally two lines. If that's not really simple, I don't know what is. :P
+It's literally two lines. If that's not really simple, then I don't know what is. :P
