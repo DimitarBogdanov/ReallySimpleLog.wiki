@@ -1,4 +1,4 @@
-RSL comes with a tiny bit of customisation. By a tiny bit I mean that you can really change one thing: whether or not to print the date and time of the logging.
+RSL comes with a tiny bit of customisation. A really tiny bit: the only customisation you have is whether or not to print the date and time of the logging.
 
 ```csharp
 Logger logger = new("<some path here>", true);
